@@ -5,21 +5,21 @@
 </div>
 
 # 個人のブログ（中国語）
-- https://blog.dorahonor.me
+- https://blog.dorahonor.moe/
 - docsify
-  - https://docsify.dorahonor.me
+  - https://docsify.dorahonor.moe/
 - VuePress-Theme-Hope
-  - https://vpthblog.dorahonor.me
-  - https://vpthdocs.dorahonor.me
+  - https://vpthblog.dorahonor.moe/
+  - https://vpthdocs.dorahonor.moe/
 - Hexo-Theme-NexT
-  - https://hexonext.dorahonor.me
+  - https://hexonext.dorahonor.moe/
 - Hugo Stack
-  - https://hugo.dorahonor.me
+  - https://hugo.dorahonor.moe/
 - Hugo Blowfish
-  - https://hugo2.dorahonor.me
+  - https://hugo2.dorahonor.moe/
 
 # 自分のプロジェクト
-- [leadership-kcgi](https://leadership.dorahonor.me)
+- [leadership-kcgi](https://leadership.dorahonor.moe/)
 
 <details>
 <summary><strong>SNS</strong></summary>
